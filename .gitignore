@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Runtime artifacts
+logs/
+runs/
+artifacts/
+*.mp4
+*.avi
+
+# Local secrets / environment
+.env
+.env.*
+!.env.example
+
+.DS_Store
+
